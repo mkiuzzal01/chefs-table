@@ -1,0 +1,21 @@
+[
+      {
+        "recipe_id": 1,
+        "recipe_name": "Spaghetti Bolognese",
+        "short_description": "Classic Italian pasta dish with a rich meat sauce.",
+        "ingredients": ["400g spaghetti", "500g ground beef", "1 onion", "2 cloves garlic", "400g canned tomatoes", "2 tbsp tomato paste", "1/2 cup red wine", "1 tsp dried oregano", "1/2 tsp dried basil", "Salt and pepper to taste", "Grated Parmesan cheese for serving"],
+        "preparing_time":45,
+        "calories": 450,
+        "recipe_image": "https://i.ibb.co/VBc1ffD/homescreenify-s-A3wym-Yqya-I-unsplash.jpg"
+      },
+      {
+        "recipe_id": 2,
+        "recipe_name": "Chicken Stir-Fry",
+        "short_description": "Quick and flavorful stir-fry with tender chicken and fresh vegetables.",
+        "ingredients": ["500g chicken breast", "1 red bell pepper", "1 green bell pepper", "1 onion", "2 cloves garlic", "200g broccoli florets", "120ml soy sauce", "2 tbsp oyster sauce", "1 tbsp sesame oil", "1 tbsp cornstarch", "2 tbsp vegetable oil", "Salt and pepper to taste"],
+        "preparing_time": 25,
+        "calories": 320,
+        "recipe_image": "https://i.ibb.co/Pg82wmr/toa-heftiba-BKf-Tpl-N3-J5o-unsplash.jpg"
+      },
+      {
+    ]
