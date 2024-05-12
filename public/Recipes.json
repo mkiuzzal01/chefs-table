@@ -18,4 +18,22 @@
         "recipe_image": "https://i.ibb.co/Pg82wmr/toa-heftiba-BKf-Tpl-N3-J5o-unsplash.jpg"
       },
       {
+        "recipe_id": 3,
+        "recipe_name": "Vegetable Curry",
+        "short_description": "A flavorful vegetarian curry loaded with colorful vegetables and aromatic spices.",
+        "ingredients": ["1 cauliflower", "2 carrots", "1 large potato", "1 onion", "2 cloves garlic", "1 can (400g) chickpeas", "400ml coconut milk", "2 tbsp curry powder", "1 tsp ground turmeric", "1 tsp ground cumin", "1 tsp ground coriander", "1 tbsp vegetable oil", "Salt and pepper to taste"],
+        "preparing_time": 40,
+        "calories": 280,
+        "recipe_image": "https://i.ibb.co/jRyQgSg/farhad-ibrahimzade-Tv-MWBS6-TIsg-unsplash.jpg"
+      },
+      {
+        "recipe_id": 4,
+        "recipe_name": "Caprese Salad",
+        "short_description": "A simple and refreshing salad showcasing the flavors of ripe tomatoes, fresh mozzarella, and fragrant basil.",
+        "ingredients": ["4 large tomatoes", "200g fresh mozzarella cheese", "1 bunch fresh basil", "2 tbsp extra virgin olive oil", "1 tbsp balsamic vinegar", "Salt and pepper to taste"],
+        "preparing_time": 15,
+        "calories": 200,
+        "recipe_image": "https://i.ibb.co/YQ29vLS/bryony-elena-d-JGe-ISqe-Eiw-unsplash.jpg"
+      },
+      {
     ]
