@@ -36,4 +36,23 @@
         "recipe_image": "https://i.ibb.co/YQ29vLS/bryony-elena-d-JGe-ISqe-Eiw-unsplash.jpg"
       },
       {
+        "recipe_id": 5,
+        "recipe_name": "Grilled Salmon",
+        "short_description": "Juicy grilled salmon fillets seasoned with herbs and lemon.",
+        "ingredients": ["4 salmon fillets", "2 tbsp olive oil", "2 cloves garlic", "1 lemon", "1 tsp dried dill", "Salt and pepper to taste"],
+        "preparing_time": 20,
+        "calories": 320,
+        "recipe_image": "https://i.ibb.co/VSkmhyk/karyna-panchenko-e7k2q18-Aw5c-unsplash.jpg"
+      },
+      {
+        "recipe_id": 6,
+        "recipe_name": "Chocolate Chip Cookies",
+        "short_description": "Classic homemade cookies loaded with chocolate chips, perfect for dessert or snack.",
+        "ingredients": ["200g all-purpose flour", "1/2 tsp baking soda", "1/4 tsp salt", "115g unsalted butter", "100g granulated sugar", "100g brown sugar", "1 egg", "1 tsp vanilla extract", "200g chocolate chips"],
+        "preparing_time":30,
+        "calories":150,
+        "recipe_image": "https://i.ibb.co/mcGyYYc/dor-farber-Tnk-KAJ7-LZQ-unsplash.jpg"
+      }
     ]
+
+  
