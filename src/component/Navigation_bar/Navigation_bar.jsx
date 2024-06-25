@@ -39,7 +39,24 @@ function Navigation_bar() {
             </li>
           </ul>
         </div>
+        <a className="lg:text-3xl font-bold">Recipe Calories</a>
       </div>
+      <div className="navbar-center hidden lg:flex">
+        <ul className="menu menu-horizontal px-1 lg:space-x-6">
+          <li>
+            <a href="#">Home</a>
+          </li>
+          <li>
+            <a href="#">Recipes</a>
+          </li>
+          <li>
+            <a href="#">About</a>
+          </li>
+          <li>
+            <a href="#">Search</a>
+          </li>
+        </ul>
+    </div>
   );
 }
 
