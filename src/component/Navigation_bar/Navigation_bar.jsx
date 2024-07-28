@@ -73,6 +73,9 @@ function Navigation_bar() {
           </svg>
           <input type="text" class="grow" placeholder="Search" />
         </label>
+        <a className="text-lg p-4 bg-[#0BE58A] rounded-full">
+          <FaUserCircle />
+        </a>
       </div>
     </div>
   );
