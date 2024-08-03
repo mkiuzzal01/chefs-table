@@ -8,6 +8,9 @@ function Banner() {
           <p className="mb-5">
             We have Expert Chef, There are might Every Italian or Chaines food cooked, <br /> Your Choice we are first Priorities.Please stay with us Every time</p>
           <div className="space-x-3">
+          <button className="btn bg-[#0BE58A] border-none rounded-full">Explore Now</button>
+          <button className="btn btn-outline text-white rounded-full">Our Feedback</button> 
+          </div>
         </div>
       </div>
     </div>
