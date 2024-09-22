@@ -15,6 +15,25 @@ const Foot_cart = ({food,wantToCook}) => {
             className="rounded-xl w-50"
           />
         </figure>
+        <div className="card-body items-center text-center">
+          <h2 className="card-title">{recipe_name}</h2>
+          <p>{short_description}</p>
+          <div className="border-y-2">
+            <h1 className="text-xl">Ingredient: {ingredients.length}</h1>
+
+              {
+                items.map((ingredient,idx)=> 
+                <div key={idx}>
+                  <ul className="list-disc">
+                    <li>{ingredient}
+                    
+                    </li>
+                  </ul>
+                </div>
+                )
+              }
+          </div>
+        </div>
       </div>
     </div>
   );
