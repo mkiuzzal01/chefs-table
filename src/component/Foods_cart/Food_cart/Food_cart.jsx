@@ -41,10 +41,13 @@ const Foot_cart = ({food,wantToCook}) => {
               <span><FaFire /></span><span>{calories} Calories</span>
             </div>
           </div>
+          <div className="card-actions">
+            <button
+             onClick={()=>wantToCook(food)}
+             className="btn bg-[#0BE58A] rounded-full"
+             >Want to Cook</button>
+          </div>
         </div>
       </div>
     </div>
   );
-};
-
-export default Foot_cart;
