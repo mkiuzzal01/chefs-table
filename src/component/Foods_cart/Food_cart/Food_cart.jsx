@@ -51,3 +51,11 @@ const Foot_cart = ({food,wantToCook}) => {
       </div>
     </div>
   );
+};
+
+Foot_cart.propTypes = {
+  food:PropTypes.object.isRequired,
+  wantToCook:PropTypes.func.isRequired
+};
+
+export default Foot_cart;
