@@ -22,3 +22,9 @@ const Foods_cart = ({wantToCook}) => {
         </div>
     );
 };
+
+Foods_cart.propTypes = {
+    wantToCook:PropTypes.func.isRequired
+};
+
+export default Foods_cart;
