@@ -1,0 +1,42 @@
+import PropTypes from "prop-types";
+import { useState } from "react";
+import { ToastContainer, toast } from 'react-toastify';
+import 'react-toastify/dist/ReactToastify.css';
+
+const Want_to_cook = ({ foods }) => {
+  const [prepFood, setPerpFood] = useState([]);
+
+  const preparing = (food) => {
+    const newPrepFood = [...prepFood, food];
+    setPerpFood(newPrepFood);
+
+    const index = foods.indexOf(food);
+    if (index > -1) {
+      foods.splice(index, 1);
+    }
+    toast.success('Currently Cooking Added')
+  };
+  return (
+    <div className="lg:w-3/2 text-center border-2 rounded-2xl p-4">
+      <div>
+        <h1 className="text-2xl font-semibold border-b-2 p-3 lg:mx-8">
+          Want to cook: {foods.length}
+        </h1>
+        <div className="overflow-auto">
+        <table className="table lg:table">
+          <thead>
+           <tr>
+           <th></th>
+            <th>Name</th>
+            <th>Time</th>
+            <th>Calories</th>
+           </tr>
+          </tbody>
+        </table>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Want_to_cook;
