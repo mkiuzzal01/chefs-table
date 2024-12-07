@@ -31,9 +31,25 @@ const Want_to_cook = ({ foods }) => {
             <th>Time</th>
             <th>Calories</th>
            </tr>
+          </thead>
+          <tbody>
+          {foods.map((food,idx) => (
+            <tr key={food.recipe_id}>
+            <td>{idx + 1}</td>
+              <td>{food.recipe_name}</td>
+              <td>{food.preparing_time} Minutes</td>
+              <td>{food.calories} Calories</td>
+              <td>
+              <button
+                onClick={() => preparing(food)}
+                className="btn bg-[#0BE58A] rounded-full">
+                Preparing
+              </button>
+              </td>
+            </tr>
+          ))}
           </tbody>
         </table>
-        </div>
       </div>
     </div>
   );
