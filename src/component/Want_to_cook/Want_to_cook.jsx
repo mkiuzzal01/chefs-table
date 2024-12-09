@@ -50,6 +50,25 @@ const Want_to_cook = ({ foods }) => {
           ))}
           </tbody>
         </table>
+        </div>
+      </div>
+      <div>
+        <h1 className="text-2xl font-semibold border-b-2 p-3 lg:mx-8">
+          Currently cooking: {prepFood.length}
+        </h1>
+        <table className="table">
+          <thead>
+            <tr>
+            <th></th>
+            <th>Name</th>
+            <th>Time</th>
+            <th>Calories</th>
+            </tr>
+          </thead>
+        <tbody>
+          {prepFood.map((food,idx) => (
+        <tbody></tbody>
+        </table>
       </div>
     </div>
   );
