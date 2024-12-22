@@ -67,7 +67,16 @@ const Want_to_cook = ({ foods }) => {
           </thead>
         <tbody>
           {prepFood.map((food,idx) => (
-        <tbody></tbody>
+            <tr key={food.recipe_id}>
+              <td>{idx + 1}</td>
+              <td>{food.recipe_name}</td>
+              <td>{food.preparing_time} minutes</td>
+              <td>{food.calories} calories</td>
+            </tr>
+          ))}
+          <tr>
+            <td></td>
+          </tbody>
         </table>
       </div>
     </div>
