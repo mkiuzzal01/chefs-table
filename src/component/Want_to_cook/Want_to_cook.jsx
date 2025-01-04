@@ -76,9 +76,18 @@ const Want_to_cook = ({ foods }) => {
           ))}
           <tr>
             <td></td>
+            <td></td>
+            <td className="font-semibold">
+              Total Minutes = {prepFood.reduce((p, c) => p + c.preparing_time, 0)}
+            </td>
+            <td className="font-semibold">
+              Total Calories = {prepFood.reduce((p, c) => p + c.calories, 0)}
+            </td>
+          </tr>
           </tbody>
         </table>
       </div>
+      <ToastContainer />
     </div>
   );
 };
