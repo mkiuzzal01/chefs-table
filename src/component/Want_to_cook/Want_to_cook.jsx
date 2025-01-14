@@ -92,4 +92,8 @@ const Want_to_cook = ({ foods }) => {
   );
 };
 
+Want_to_cook.propTypes = {
+  foods: PropTypes.array,
+};
+
 export default Want_to_cook;
