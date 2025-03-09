@@ -9,8 +9,18 @@ import { useState } from "react";
 import { ToastContainer, toast } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
 
-
 function App() {
+  const [foods,setFoods] = useState([]);
+
+  const wantToCook = (food)=>{
+    const newFoods = [...foods,food];
+    const duplicate = foods.find((f)=>f.recipe_id === food.recipe_id);
+    if(duplicate){
+      toast.warn('Already Exist')
+    }else{
+      setFoods(newFoods);
+    }
+  }
   return (
     <>
       <header className="max-w-[1320px] m-auto px-3">
@@ -19,6 +29,7 @@ function App() {
         </nav>
         <Banner></Banner>
       </header>
+      <Recipes></Recipes>
     </>
   );
 }
