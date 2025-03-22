@@ -39,6 +39,9 @@ function App() {
         <Want_to_cook foods={foods}></Want_to_cook>
       </main>
       {/* this is footer part here */}
+      <footer className="px-3">
+        <Footer></Footer>
+      </footer>
       <ToastContainer />
     </>
   );
