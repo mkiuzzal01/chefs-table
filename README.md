@@ -15,3 +15,9 @@ A responsive recipe discovery and cooking queue application built with React, Vi
 - React 18 & Vite
 - Tailwind CSS & DaisyUI
 - React Icons & React Toastify
+
+## Run Locally
+```bash
+npm install
+npm run dev
+```
